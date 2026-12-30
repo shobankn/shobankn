@@ -6,8 +6,6 @@
 
 ## Hi, I'm Shoban Ali 👋
 
-<img src="https://github.com/shobankn.png?size=320" width="160" align="right" alt="Shoban Ali">
-
 I'm a Full Stack Developer and Software Engineering graduate from Abbottabad, Pakistan. I have built and deployed **25+ web and mobile applications**, including revenue-generating multi-tenant SaaS platforms, taking features from requirements to production on the web, Google Play and the Apple App Store.
 
 ## What I do
