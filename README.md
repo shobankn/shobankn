@@ -6,45 +6,41 @@
 
 ## Hi, I'm Shoban Ali 👋
 
-I'm a Full Stack Developer and Software Engineering graduate from Abbottabad, Pakistan. I have built and deployed **20+ web and mobile applications**, including revenue-generating multi-tenant SaaS platforms, taking features from requirements to production on the web, Google Play and the Apple App Store.
+I'm a Full Stack Developer and Software Engineering graduate from Abbottabad, Pakistan. I have built and deployed **25+ web and mobile applications**, including revenue-generating multi-tenant SaaS platforms, taking features from requirements to production on the web, Google Play and the Apple App Store.
 
 ## What I do
 
-- **SaaS platforms:** multi-tenant architecture, Super Admin panels, role-based access control
-- **Web and mobile:** MERN, Next.js, Angular, Ionic and Capacitor
-- **Integrations:** Stripe payments and webhooks, real-time chat, live location tracking, email and PDF automation
-- **AI and data:** n8n workflow automation, AI agents, RAG, machine learning with Python
+- SaaS platforms: Multi-tenant architecture, Super Admin panels, role-based access control (RBAC), and subscription management.
+- Frontend development: React.js, Next.js, Angular, JavaScript, TypeScript, Tailwind CSS, and responsive web design.
+- Backend development: Node.js, Express.js, Python, FastAPI, RESTful APIs, JWT authentication, API security, and server-side development.
+- Mobile app development: Ionic, Capacitor, and cross-platform mobile applications.
+- Databases: MongoDB, PostgreSQL, MySQL, Mongoose, SQL and NoSQL databases, database design, and query optimization.
+- Integrations: Stripe payments and webhooks, Socket.IO, LiveKit, real-time chat, live location tracking, Google Maps, email, and PDF automation.
+- AI and data: Python, machine learning, deep learning, AI agents, RAG, n8n workflow automation, TensorFlow, Scikit-learn, Pandas, and NumPy.
+- Cloud and deployment: AWS EC2, Railway, Render, Firebase, Cloudinary, Nginx, domain configuration, and SSL certificates.
+- Development tools: Git, GitHub, Postman, VS Code, and Jupyter Notebook.
 
 ## Experience
 
-**Full Stack Web Developer · Hifah Technology**, Abbottabad · Oct 2024 – Present
+**Full Stack Web Developer · Hifah Technology**, Abbottabad ·
 
 - Build, deploy and maintain full-stack web and mobile applications
 - Design REST APIs and integrate third-party services
 - Set up CI/CD with GitHub Actions and deploy to AWS EC2, Vercel, VPS and physical servers
 - Work directly with clients to turn business requirements into working products
 
-## Featured projects
-
-| Project | What it is | Links |
-|---|---|---|
-| **UBK Towing Command Center** | Multi-tenant SaaS for the towing industry: public site, Super Admin panel, Company and Driver portals | [Website](https://ubktowing.com) · [Dashboard](https://dashboard.ubktowing.com) |
-| **PickNest** | E-commerce mobile app with a Next.js admin dashboard | [Google Play](https://play.google.com/store/apps/details?id=com.eagleenterprises.app) · [App Store](https://apps.apple.com/us/app/pick-nest/id6779600815) |
-| **FieldTripLink** | Educational trip management with booking, live driver tracking, payments and chat | [Live](https://fieldtriplink.com) |
-| **FlatyWeb** | Real estate platform with search, filters and buyer–seller chat | [Live](https://flaty.pk) |
-| **Hifah Technology** | Company website, front end and back end | [Live](https://hifahtechnologies.com) |
 
 ## Tech stack
 
 | Area | Tools |
 |---|---|
-| Frontend | HTML5, CSS3, JavaScript, React, Next.js, Angular, Tailwind CSS, Bootstrap 5 |
+| Frontend | HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Angular, Tailwind CSS, Bootstrap 5 |
 | Mobile | Ionic, Capacitor |
-| Backend | Node.js, Express.js, REST APIs |
-| Data | MongoDB, MySQL, Redis |
-| Cloud and DevOps | AWS EC2, Vercel, VPS, Docker, GitHub Actions, Git |
-| AI and automation | n8n, AI agents, LLM APIs, prompt engineering, RAG |
-| Machine learning | Python, NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn |
+| Backend | Node.js, Express.js, Python, FastAPI, REST APIs, JWT, Socket.IO |
+| Data | MongoDB, PostgreSQL, MySQL, Redis, Mongoose, SQL, NoSQL |
+| Cloud and DevOps | AWS EC2, Vercel, Railway, Render, VPS, Docker, Nginx, GitHub Actions, Git, Firebase, Cloudinary |
+| AI and automation | n8n, AI agents, LLM APIs, prompt engineering, RAG, workflow automation |
+| Machine learning | Python, NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn, TensorFlow, Keras, deep learning |
 
 ## Education
 
